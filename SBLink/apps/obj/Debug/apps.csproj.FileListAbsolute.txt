@@ -1,0 +1,48 @@
+C:\Users\PAVEL\Desktop\project\sumch\apps\apps\obj\Debug\apps.csproj.AssemblyReference.cache
+C:\Users\PAVEL\Desktop\project\sumch\apps\apps\obj\Debug\apps.Properties.Resources.resources
+C:\Users\PAVEL\Desktop\project\sumch\apps\apps\obj\Debug\apps.csproj.GenerateResource.cache
+C:\Users\PAVEL\Desktop\project\sumch\apps\apps\obj\Debug\apps.csproj.CoreCompileInputs.cache
+C:\Users\PAVEL\Desktop\project\sumch\apps\apps\obj\Debug\apps.csproj.ResolveComReference.cache
+C:\Users\PAVEL\Desktop\project\sumch\apps\apps\bin\Debug\peredal.docx
+C:\Users\PAVEL\Desktop\project\sumch\apps\apps\bin\Debug\Расчет активности.exe.config
+C:\Users\PAVEL\Desktop\project\sumch\apps\apps\bin\Debug\Расчет активности.exe
+C:\Users\PAVEL\Desktop\project\sumch\apps\apps\bin\Debug\Расчет активности.pdb
+C:\Users\PAVEL\Desktop\project\sumch\apps\apps\obj\Debug\Расчет активности.exe
+C:\Users\PAVEL\Desktop\project\sumch\apps\apps\obj\Debug\Расчет активности.pdb
+C:\Users\PAVEL\Desktop\project\sumch\apps\apps\obj\Debug\apps.SBref.resources
+C:\Users\PAVEL\Desktop\project\sumch\SBref\apps\bin\Debug\peredal.docx
+C:\Users\PAVEL\Desktop\project\sumch\SBref\apps\bin\Debug\Расчет активности.exe.config
+C:\Users\PAVEL\Desktop\project\sumch\SBref\apps\bin\Debug\Расчет активности.exe
+C:\Users\PAVEL\Desktop\project\sumch\SBref\apps\bin\Debug\Расчет активности.pdb
+C:\Users\PAVEL\Desktop\project\sumch\SBref\apps\obj\Debug\apps.csproj.AssemblyReference.cache
+C:\Users\PAVEL\Desktop\project\sumch\SBref\apps\obj\Debug\apps.csproj.ResolveComReference.cache
+C:\Users\PAVEL\Desktop\project\sumch\SBref\apps\obj\Debug\apps.SBref.resources
+C:\Users\PAVEL\Desktop\project\sumch\SBref\apps\obj\Debug\apps.Properties.Resources.resources
+C:\Users\PAVEL\Desktop\project\sumch\SBref\apps\obj\Debug\apps.csproj.GenerateResource.cache
+C:\Users\PAVEL\Desktop\project\sumch\SBref\apps\obj\Debug\apps.csproj.CoreCompileInputs.cache
+C:\Users\PAVEL\Desktop\project\sumch\SBref\apps\obj\Debug\Расчет активности.exe
+C:\Users\PAVEL\Desktop\project\sumch\SBref\apps\obj\Debug\Расчет активности.pdb
+C:\Users\PAVEL\Desktop\project\sumch\SBLink\apps\bin\Debug\peredal.docx
+C:\Users\PAVEL\Desktop\project\sumch\SBLink\apps\obj\Debug\apps.csproj.AssemblyReference.cache
+C:\Users\PAVEL\Desktop\project\sumch\SBLink\apps\obj\Debug\apps.csproj.ResolveComReference.cache
+C:\Users\PAVEL\Desktop\project\sumch\SBLink\apps\obj\Debug\apps.Properties.Resources.resources
+C:\Users\PAVEL\Desktop\project\sumch\SBLink\apps\obj\Debug\apps.csproj.GenerateResource.cache
+C:\Users\PAVEL\Desktop\project\sumch\SBLink\apps\obj\Debug\apps.csproj.CoreCompileInputs.cache
+C:\Users\PAVEL\Desktop\project\sumch\SBLink\apps\obj\Debug\apps.Body.resources
+C:\Users\PAVEL\Desktop\project\sumch\SBLink\apps\bin\Debug\EnHelper.exe.config
+C:\Users\PAVEL\Desktop\project\sumch\SBLink\apps\bin\Debug\EnHelper.exe
+C:\Users\PAVEL\Desktop\project\sumch\SBLink\apps\bin\Debug\EnHelper.pdb
+C:\Users\PAVEL\Desktop\project\sumch\SBLink\apps\obj\Debug\EnHelper.exe
+C:\Users\PAVEL\Desktop\project\sumch\SBLink\apps\obj\Debug\EnHelper.pdb
+D:\sumch\SBLink\apps\bin\Debug\peredal.docx
+D:\sumch\SBLink\apps\bin\Debug\EnHelper.exe.config
+D:\sumch\SBLink\apps\bin\Debug\EnHelper.exe
+D:\sumch\SBLink\apps\bin\Debug\EnHelper.pdb
+D:\sumch\SBLink\apps\obj\Debug\apps.csproj.AssemblyReference.cache
+D:\sumch\SBLink\apps\obj\Debug\apps.csproj.ResolveComReference.cache
+D:\sumch\SBLink\apps\obj\Debug\apps.Body.resources
+D:\sumch\SBLink\apps\obj\Debug\apps.Properties.Resources.resources
+D:\sumch\SBLink\apps\obj\Debug\apps.csproj.GenerateResource.cache
+D:\sumch\SBLink\apps\obj\Debug\apps.csproj.CoreCompileInputs.cache
+D:\sumch\SBLink\apps\obj\Debug\EnHelper.exe
+D:\sumch\SBLink\apps\obj\Debug\EnHelper.pdb
